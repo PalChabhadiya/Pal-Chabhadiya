@@ -11,5 +11,5 @@
 - 🌐 Website Analytics Dashboard
 
 ## 📫 Connect with me
-- LinkedIn: https://linkedin.com/in/pal-chabhadiya  
+- LinkedIn: https://www.linkedin.com/in/pal-chabhadiya-292188254/   
 - GitHub: https://github.com/PalChabhadiya
